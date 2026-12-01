@@ -8,30 +8,31 @@
   <style>
     :root{--ink:#253632;--muted:#66736c;--green:#315c4d;--mint:#e7efe8;--paper:#f6f4ee;--gold:#bd8c48;--line:#e6e5dc}
     *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
-    header{padding:48px 5vw;background:var(--green);color:white}header p{max-width:780px;color:#e5eee7}main{width:min(920px,92%);margin:38px auto 70px}.notice,.day,.spots{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin:18px 0}.notice{border-left:5px solid var(--gold);background:#f5efe2}.day h2,.spots h2{color:var(--green);margin:0 0 6px}.meta{color:var(--gold);font-size:.88rem;font-weight:700}.stop{display:grid;grid-template-columns:125px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #efeee8}.stop:last-of-type{border:0}.time{font-weight:700;color:var(--gold)}a{color:var(--green)}ul{padding-left:22px}.small{color:var(--muted);font-size:.94rem}.spot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.spot-card{padding:15px;background:#f7f8f4;border-radius:13px}.spot-card strong{display:block;color:var(--green)}.spot-card p{margin:4px 0 8px;color:var(--muted);font-size:.93rem}.map-link,.route-link{display:inline-block;padding:8px 13px;border:1px solid #dfe7df;border-radius:999px;background:#fff;text-decoration:none;font-size:.88rem;font-weight:700}.map-link:hover,.route-link:hover{background:var(--mint)}.route-box{margin:18px 0 0;padding:16px;background:var(--mint);border-radius:14px}.route-box p{margin:0 0 10px}.route-box .small{margin-top:9px}footer{text-align:center;padding:24px;color:var(--muted)}
-    @media(max-width:560px){header{padding:36px 5vw}.day,.spots{padding:18px}.stop{grid-template-columns:1fr;gap:2px}}
+    header{padding:48px 5vw;background:var(--green);color:white}header p{max-width:780px;color:#e5eee7}main{width:min(920px,92%);margin:38px auto 70px}.notice,.day,.spots{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin:18px 0}.notice{border-left:5px solid var(--gold);background:#f5efe2}.day{position:relative;padding-top:62px}.day h2,.spots h2{color:var(--green);margin:0 0 6px}.meta{color:var(--gold);font-size:.88rem;font-weight:700}.stop{display:grid;grid-template-columns:125px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #efeee8}.stop:last-of-type{border:0}.time{font-weight:700;color:var(--gold)}a{color:var(--green)}ul{padding-left:22px}.small{color:var(--muted);font-size:.94rem}.spot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.spot-card{padding:15px;background:#f7f8f4;border-radius:13px}.spot-card strong{display:block;color:var(--green)}.spot-card p{margin:4px 0 8px;color:var(--muted);font-size:.93rem}.map-link,.route-link{display:inline-block;padding:8px 13px;border:1px solid #dfe7df;border-radius:999px;background:#fff;text-decoration:none;font-size:.88rem;font-weight:700}.map-link:hover,.route-link:hover{background:var(--mint)}.route-top{position:absolute;top:18px;right:22px}.route-label{font-size:.72rem;color:var(--muted);margin-right:7px}footer{text-align:center;padding:24px;color:var(--muted)}
+    @media(max-width:560px){header{padding:36px 5vw}.day,.spots{padding:18px}.day{padding-top:64px}.route-top{top:14px;right:14px}.route-label{display:none}.stop{grid-template-columns:1fr;gap:2px}}
   </style>
 </head>
 <body>
   <header>
     <p>Japón · diciembre de 2026</p>
     <h1>Kioto en tres jornadas + Osaka el viernes 11</h1>
-    <p>El viernes 11 es la mejor elección para Osaka según la captura: 16 °C, 9 °C y 0 mm. Itinerario agrupado por zonas, con rutas completas por día que puedes abrir en Google Maps.</p>
+    <p>El viernes 11 es la mejor elección para Osaka según la captura: 16 °C, 9 °C y 0 mm. Itinerario agrupado por zonas, con una ruta de Google Maps por día.</p>
   </header>
   <main>
     <div class="notice"><strong>Nota sobre los «tres días» en Kioto:</strong> con el plan y las noches de hotel actuales, son el martes 8 (llegada y tarde), miércoles 9 y jueves 10; solo los días 9 y 10 son jornadas completas. El sábado 12 ya es el traslado a Takayama. Para tener tres días completos en Kioto habría que cambiar noches/fechas y probablemente el traslado; no lo he supuesto.</div>
 
     <article class="day">
+      <a class="route-link route-top" href="https://www.google.com/maps/dir/?api=1&amp;origin=Nishiki+Market%2C+Kyoto&amp;destination=Kamo+River%2C+Kyoto&amp;waypoints=Pontocho+Alley%2C+Kyoto&amp;travelmode=walking" target="_blank" rel="noopener" aria-label="Abrir ruta completa del día 8 en Google Maps">Ruta del día 8 ↗</a>
       <span class="meta">MARTES 8 · LLEGADA · KIOTO CENTRO</span>
       <h2>Una tarde ligera, sin visitas con horario ajustado</h2>
       <p>El día empieza con el trayecto desde Tokio y el check-in. La previsión compartida marca lluvia ligera (3,5 mm), así que no metería templos alejados ni una excursión. Deja equipaje, come y adapta el paseo a la hora real de llegada y al cansancio.</p>
       <div class="stop"><span class="time">Tras el check-in</span><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Nishiki+Market+Kyoto">Mercado de Nishiki</a> y calles cubiertas del centro</strong><br>Buena opción para resguardarse y picar algo; confirma horarios porque algunos puestos pueden cerrar pronto.</div></div>
       <div class="stop"><span class="time">Atardecer</span><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Pontocho+Alley+Kyoto">Pontocho</a> y orilla del río Kamo</strong><br>Paseo corto si la lluvia da tregua. Cena por el centro; reserva si queréis un restaurante concreto.</div></div>
       <p class="small">Plan B si el traslado se retrasa o llueve: cena cerca del alojamiento y descanso.</p>
-      <div class="route-box"><p><strong>Ruta completa del día 8</strong> · Nishiki → Pontocho → río Kamo</p><a class="route-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Nishiki+Market%2C+Kyoto&amp;destination=Kamo+River%2C+Kyoto&amp;waypoints=Pontocho+Alley%2C+Kyoto&amp;travelmode=walking" target="_blank" rel="noopener">Abrir ruta del día 8 en Google Maps ↗</a><p class="small">El enlace muestra el paseo previsto a pie; si llegas tarde o llueve, omite paradas.</p></div>
     </article>
 
     <article class="day">
+      <a class="route-link route-top" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fushimi+Inari+Taisha%2C+Kyoto&amp;destination=Gion+Shirakawa%2C+Kyoto&amp;waypoints=Kiyomizu-dera%2C+Kyoto%7CKodai-ji%2C+Kyoto%7CYasaka+Shrine%2C+Kyoto%7CMaruyama+Park%2C+Kyoto&amp;travelmode=transit" target="_blank" rel="noopener" aria-label="Abrir ruta completa del día 9 en Google Maps">Ruta del día 9 ↗</a>
       <span class="meta">MIÉRCOLES 9 · SUR Y ESTE DE KIOTO · LLUVIA INTERMITENTE</span>
       <h2>Fushimi Inari temprano; terminar en Higashiyama y Gion al anochecer</h2>
       <p>La previsión indica 4,7 mm. Para evitar volver sobre nuestros pasos, hacemos primero el punto más al sur y recorremos Higashiyama de sur a norte, dejando Gion para el final. En diciembre anochece pronto; el barrio y las calles tradicionales tienen ambiente nocturno, pero las iluminaciones especiales de templos no están garantizadas cada noche. Comprueba eventos y aperturas de 2026 antes de contar con ellos.</p>
@@ -42,10 +43,10 @@
       <div class="stop"><span class="time">13:30–16:30</span><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Kodai-ji+Temple+Kyoto">Kodai-ji</a>, Nene-no-michi, <a href="https://www.google.com/maps/search/?api=1&amp;query=Yasaka+Shrine+Kyoto">Yasaka-jinja</a> y Maruyama Park</strong><br>Escoge los recintos que estén abiertos y resulten cómodos con el tiempo; no hace falta visitar cada templo y calle.</div></div>
       <div class="stop"><span class="time">16:30–18:30</span><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Gion+Shirakawa+Kyoto">Gion Shirakawa</a> y callejuelas de Gion</strong><br>Termina con un paseo después del atardecer y cena por la zona. La iluminación urbana crea ambiente, pero confirma aparte cualquier evento nocturno especial. Respeta las normas locales y la privacidad de residentes y visitantes.</div></div>
       <p class="small">Si la lluvia aprieta: conserva Fushimi Inari temprano y Kiyomizu-dera como prioridades; reduce las calles y jardines, y alarga la pausa de almuerzo/café.</p>
-      <div class="route-box"><p><strong>Ruta completa del día 9</strong> · Fushimi Inari → Kiyomizu-dera → Kodai-ji → Yasaka-jinja/Maruyama → Gion Shirakawa</p><a class="route-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fushimi+Inari+Taisha%2C+Kyoto&amp;destination=Gion+Shirakawa%2C+Kyoto&amp;waypoints=Kiyomizu-dera%2C+Kyoto%7CKodai-ji%2C+Kyoto%7CYasaka+Shrine%2C+Kyoto%7CMaruyama+Park%2C+Kyoto&amp;travelmode=transit" target="_blank" rel="noopener">Abrir ruta del día 9 en Google Maps ↗</a><p class="small">La ruta es larga: combina transporte público entre Fushimi y Higashiyama y continúa a pie por los puntos cercanos. Google Maps puede ajustar el orden o los tramos según horarios y servicio.</p></div>
     </article>
 
     <article class="day">
+      <a class="route-link route-top" href="https://www.google.com/maps/dir/?api=1&amp;origin=Arashiyama+Bamboo+Grove%2C+Kyoto&amp;destination=Togetsukyo+Bridge%2C+Kyoto&amp;waypoints=Nonomiya+Shrine%2C+Kyoto%7CTenryu-ji%2C+Kyoto&amp;travelmode=walking" target="_blank" rel="noopener" aria-label="Abrir ruta completa del día 10 en Google Maps">Ruta del día 10 ↗</a>
       <span class="meta">JUEVES 10 · OESTE DE KIOTO · LLUVIA FUERTE PREVISTA</span>
       <h2>Arashiyama con plan corto; no encadenar el norte de la ciudad</h2>
       <p>La captura marca 14,2 mm y lluvia en varios tramos. Mantengo Arashiyama como visita condicionada, pero quito el salto hasta Kinkaku-ji/Ryoan-ji: combinar ambos sectores en un día lluvioso supone más traslados y menos disfrute. Revisa el pronóstico local la noche anterior y por la mañana.</p>
@@ -55,10 +56,10 @@
       <div class="stop"><span class="time">12:30–14:00</span><div><strong>Almuerzo en Arashiyama</strong><br>Escoge un sitio cercano y resguárdate.</div></div>
       <div class="stop"><span class="time">Tarde</span><div><strong>Regreso temprano y plan cubierto</strong><br>Deja margen para una pausa, cafés, tiendas o una actividad interior en el centro. No añadas Kinkaku-ji y Ryoan-ji a menos que el tiempo mejore claramente y los traslados encajen.</div></div>
       <p class="small"><strong>Alternativa si amanece con lluvia intensa:</strong> cancela el paseo de bosque/ribera y no fuerces Arashiyama; elige una actividad cubierta accesible desde el centro. Si ya tenéis entradas o una reserva, comprobad política de cambios y transporte.</p>
-      <div class="route-box"><p><strong>Ruta completa del día 10</strong> · Bosque de bambú/Nonomiya → Tenryu-ji → puente Togetsukyo</p><a class="route-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Arashiyama+Bamboo+Grove%2C+Kyoto&amp;destination=Togetsukyo+Bridge%2C+Kyoto&amp;waypoints=Nonomiya+Shrine%2C+Kyoto%7CTenryu-ji%2C+Kyoto&amp;travelmode=walking" target="_blank" rel="noopener">Abrir ruta del día 10 en Google Maps ↗</a><p class="small">Si llueve fuerte, descarta el paseo exterior y consulta el enlace solo para los accesos entre templos.</p></div>
     </article>
 
     <article class="day">
+      <a class="route-link route-top" href="https://www.google.com/maps/dir/?api=1&amp;origin=Kyoto+Station&amp;destination=Kyoto+Station&amp;waypoints=Osaka+Castle%2C+Osaka%7CKuromon+Ichiba+Market%2C+Osaka%7CDen+Den+Town%2C+Osaka%7CShinsaibashi-suji%2C+Osaka%7CDotonbori%2C+Osaka&amp;travelmode=transit" target="_blank" rel="noopener" aria-label="Abrir ruta completa del día 11 en Google Maps">Ruta del día 11 ↗</a>
       <span class="meta">VIERNES 11 · DÍA COMPLETO EN OSAKA · SECO</span>
       <h2>Castillo por la mañana, Namba y Dotonbori al anochecer</h2>
       <p>Sí: el 11 es la mejor fecha de la captura para hacer Osaka, y el itinerario queda dedicado entero a la ciudad. Sal pronto desde Kioto, agrupa las visitas hacia el sur y vuelve a dormir a Kioto para mantener el alojamiento existente.</p>
@@ -71,14 +72,13 @@
       <div class="stop"><span class="time">17:30–20:00</span><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Dotonbori+Osaka">Dotonbori y cena</a></strong><br>Disfruta el canal, los letreros y la comida callejera al anochecer. Reserva si queréis un restaurante específico; Wagyu Idaten requiere confirmar sucursal y disponibilidad.</div></div>
       <div class="stop"><span class="time">Noche</span><div><strong>Regreso a Kioto</strong><br>Consulta el tren de vuelta y deja margen para caminar hasta la estación. No apures el último servicio.</div></div>
       <p class="small"><strong>Para disfrutar más:</strong> la visita al castillo y el parque es el bloque largo; elige como máximo una parada opcional entre Den Den Town y Amerikamura. Umeda queda fuera para evitar cruzar la ciudad y dispersar el día.</p>
-      <div class="route-box"><p><strong>Ruta completa del día 11</strong> · Kioto → Castillo de Osaka → Kuromon → Nipponbashi → Shinsaibashi → Dotonbori → Kioto</p><a class="route-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Kyoto+Station&amp;destination=Kyoto+Station&amp;waypoints=Osaka+Castle%2C+Osaka%7CKuromon+Ichiba+Market%2C+Osaka%7CDen+Den+Town%2C+Osaka%7CShinsaibashi-suji%2C+Osaka%7CDotonbori%2C+Osaka&amp;travelmode=transit" target="_blank" rel="noopener">Abrir ruta del día 11 en Google Maps ↗</a><p class="small">Incluye el trayecto desde y hasta Kyoto Station y las paradas urbanas. Si no vais a Den Den Town, edita la ruta en Maps y quita ese waypoint; confirma los trenes de vuelta.</p></div>
     </article>
 
     <article class="day">
+      <a class="route-link route-top" href="https://www.google.com/maps/dir/?api=1&amp;origin=Kyoto+Station&amp;destination=Takayama+Station&amp;travelmode=transit" target="_blank" rel="noopener" aria-label="Abrir ruta de traslado del día 12 a Takayama en Google Maps">Ruta del día 12 ↗</a>
       <span class="meta">SÁBADO 12 · KIOTO → TAKAYAMA</span>
       <h2>Traslado, no una cuarta jornada de visitas</h2>
       <p>El alojamiento de Kioto está reservado hasta el día 12 y el itinerario continúa hacia Takayama. Desayuna, haz el check-out y llega con margen a la estación para la conexión. La previsión seca no cambia que sea un día de traslado.</p>
-      <div class="route-box"><p><strong>Ruta de traslado del día 12</strong> · alojamiento en Kioto → estación de Kioto → alojamiento en Takayama</p><a class="route-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Kyoto+Station&amp;destination=Takayama+Station&amp;travelmode=transit" target="_blank" rel="noopener">Abrir traslado Kioto–Takayama en Google Maps ↗</a><p class="small">Consulta horarios y reserva de tren; Maps es orientativo y puede no reflejar disponibilidad de plazas.</p></div>
     </article>
 
     <section class="spots" id="spots-kioto">
@@ -121,7 +121,7 @@
         <div class="spot-card"><strong>Ceremonia del té en Kioto</strong><p>Experiencia con reserva y ubicación a elegir.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Kyoto+tea+ceremony">Google Maps ↗</a></div>
         <div class="spot-card"><strong>Alquiler de kimono en Higashiyama</strong><p>Reserva y revisa devolución y lluvia.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=kimono+rental+Higashiyama+Kyoto">Google Maps ↗</a></div>
       </div>
-      <p class="small">Los enlaces de ruta abren el plan del día con todas sus paradas. Google Maps puede recalcular el orden, los trayectos o los horarios; verifica cada tramo y elimina las paradas opcionales que no quieras visitar.</p>
+      <p class="small">Cada botón de ruta está en la esquina superior derecha del día e incluye el conjunto de paradas previstas. Google Maps puede recalcular el orden, los trayectos o los horarios; verifica cada tramo y elimina las paradas opcionales que no quieras visitar.</p>
     </section>
 
     <p class="small">El tiempo (8–13 de diciembre), las temperaturas y la lluvia se han interpretado de la captura compartida; es un pronóstico, no una garantía. Revisa previsión actualizada, aperturas, reservas y conexiones antes de cada salida.</p>
