@@ -14,13 +14,13 @@
 body { font-family:'DM Sans',sans-serif; background:var(--paper); color:var(--ink); line-height:1.7; }
 a { color:var(--green); }
 img { display:block; max-width:100%; height:auto; }
-header { min-height:82vh; background:linear-gradient(90deg,rgba(17,34,29,.65),rgba(17,34,29,.12)),url('Japan2026_assets/image4.jpeg') center/cover; display:flex; align-items:flex-end; color:white;[...]
+header { min-height:82vh; background:linear-gradient(90deg,rgba(17,34,29,.65),rgba(17,34,29,.12)),url('Japan2026_assets/image4.jpeg') center/cover; display:flex; align-items:flex-end; color:white; }
 .hero { max-width:760px; }
 .eyebrow { text-transform:uppercase; letter-spacing:.18em; font-size:.78rem; font-weight:700; color:#e7d4ad; }
 header h1 { font:700 clamp(3rem,8vw,6.6rem)/1.02 'Playfair Display',serif; margin:14px 0; }
 header h2 { font-size:clamp(1.1rem,2.4vw,1.55rem); font-weight:400; }
 header p { margin-top:22px; color:#f1eee5; }
-nav { position:sticky; top:0; z-index:10; display:flex; justify-content:center; flex-wrap:wrap; gap:8px 22px; padding:14px 20px; background:rgba(255,255,255,.96); box-shadow:0 4px 20px #1c302512; [...]
+nav { position:sticky; top:0; z-index:10; display:flex; justify-content:center; flex-wrap:wrap; gap:8px 22px; padding:14px 20px; background:rgba(255,255,255,.96); box-shadow:0 4px 20px #1c302512; }
 nav a { text-decoration:none; font-size:.9rem; font-weight:700; white-space:nowrap; }
 .container { width:min(1120px,91%); margin:auto; padding:64px 0; }
 section { scroll-margin-top:82px; margin-bottom:72px; }
@@ -46,7 +46,7 @@ h2.section { font:700 clamp(2rem,4vw,3rem)/1.15 'Playfair Display',serif; margin
 .flow-item b { display:block; color:var(--green); margin-bottom:4px; }
 .flow-item p { color:var(--muted); font-size:.93rem; }
 .day-plan { margin:22px 0 0 62px; border:1px solid var(--line); border-radius:15px; overflow:hidden; background:#fff; }
-.day-plan summary { cursor:pointer; padding:15px 18px; background:#f7f8f4; color:var(--green); font-weight:700; list-style:none; display:flex; justify-content:space-between; align-items:center; ga[...]
+.day-plan summary { cursor:pointer; padding:15px 18px; background:#f7f8f4; color:var(--green); font-weight:700; list-style:none; display:flex; justify-content:space-between; align-items:center; }
 .day-plan summary::-webkit-details-marker { display:none; }
 .day-plan summary::after { content:'＋'; font-size:1.25rem; color:var(--gold); }
 .day-plan[open] summary::after { content:'−'; }
@@ -75,35 +75,34 @@ h2.section { font:700 clamp(2rem,4vw,3rem)/1.15 'Playfair Display',serif; margin
 .list li { padding-left:3px; margin:6px 0; }
 footer { background:var(--green); color:#fff; text-align:center; padding:42px 20px; }
 footer p + p { color:#d5e0d6; font-size:.9rem; margin-top:5px; }
-@media(max-width:680px) { header { min-height:72vh; } nav { justify-content:flex-start; gap:8px 16px; } nav a { font-size:.82rem; } .container { padding:42px 0; } section { margin-bottom:52px; } .[...]
+@media(max-width:680px) { header { min-height:72vh; } nav { justify-content:flex-start; gap:8px 16px; } nav a { font-size:.82rem; } .container { padding:42px 0; } section { margin-bottom:52px; } .day-lead,.flow,.day-plan { margin-left:0; } .stop-list li { grid-template-columns:88px 1fr; } }
 </style>
 </head>
 <body>
 <header><div class="hero"><span class="eyebrow">Cuaderno de viaje · 4—16 diciembre</span><h1>Japón,<br></h1><h2></h2><p>Tokio · Kioto · Takayama · Kanazawa</p></div></header>
-<nav aria-label="Navegación principal"><a href="#intro">La idea</a><a href="#ruta">Ruta</a><a href="#transportes">Transportes</a><a href="#alojamientos">Alojamientos</a><a href="#tokio">Tokio</a>[...]
+<nav aria-label="Navegación principal"><a href="#intro">La idea</a><a href="#ruta">Ruta</a><a href="#transportes">Transportes</a><a href="#alojamientos">Alojamientos</a><a href="#tokio">Tokio</a><a href="#kioto">Kioto</a><a href="#takayama">Takayama</a><a href="#kanazawa">Kanazawa</a><a href="#restaurantes">Comer</a></nav>
 <main class="container">
-    <section id="intro"><span class="section-kicker">Antes de salir</span><h2 class="section">Una ruta, muchas maneras de vivirla</h2><div class="card"><p>Esta guía reúne las visitas del itinera[...]
-    <section id="ruta"><span class="section-kicker">El recorrido</span><h2 class="section">Trece días, cuatro paradas</h2><div class="route-grid"><div class="route-card"><strong>4—8 dic · Toki[...]
-    <section id="transportes"><span class="section-kicker">Moverse entre ciudades</span><h2 class="section">Transportes</h2><div class="card"><p>La presentación incluye una tabla de trayectos y c[...]
-    <section id="alojamientos"><span class="section-kicker">Dónde descansar</span><h2 class="section">Alojamientos</h2><div class="stay-grid"><div class="card"><h3>Tokio · Kura Kagurazaka</h3><p[...]
+    <section id="intro"><span class="section-kicker">Antes de salir</span><h2 class="section">Una ruta, muchas maneras de vivirla</h2><div class="card"><p>Esta guía reúne las visitas del itinerario de Japón.</p></div></section>
+    <section id="ruta"><span class="section-kicker">El recorrido</span><h2 class="section">Trece días, cuatro paradas</h2><div class="route-grid"><div class="route-card"><strong>4—8 dic · Tokio</strong><span>Primera parada</span></div><div class="route-card"><strong>8—12 dic · Kioto</strong><span>Segunda parada</span></div><div class="route-card"><strong>12—14 dic · Takayama</strong><span>Tercera parada</span></div><div class="route-card"><strong>14—15 dic · Kanazawa</strong><span>Cuarta parada</span></div></div></section>
+    <section id="transportes"><span class="section-kicker">Moverse entre ciudades</span><h2 class="section">Transportes</h2><div class="card"><p>Consulta los trayectos y horarios antes de viajar.</p></div></section>
+    <section id="alojamientos"><span class="section-kicker">Dónde descansar</span><h2 class="section">Alojamientos</h2><div class="stay-grid"><div class="card"><h3>Tokio · Kura Kagurazaka</h3></div><div class="card"><h3>Kioto · Hotel</h3></div></div></section>
     <section id="tokio"><span class="section-kicker">4—8 diciembre</span><h2 class="section">🗼 Tokio</h2>
-        <article class="day" id="dia4"><a class="route-link route-top" href="https://www.google.com/maps/dir/?api=1&amp;origin=Narita+International+Airport&amp;destination=Kabukicho%2C+Shinjuku%2C[...]
-        <article class="day" id="dia5"><div class="day-head"><span class="day-number">05</span><div><span class="day-date">Sábado · este de Tokio</span><h3>🏮 Asakusa, Ueno y Akihabara</h3></d[...]
-        <article class="day" id="dia6"><div class="day-head"><span class="day-number">06</span><div><span class="day-date">Domingo · oeste de Tokio</span><h3>🌳 Harajuku, Meiji y Shibuya</h3></[...]
-        <article class="day" id="dia7"><div class="day-head"><span class="day-number">07</span><div><span class="day-date">Lunes · mercado y bahía</span><h3>🐟 Tsukiji, Ginza y luces de Tokio<[...]
+        <article class="day" id="dia4"><div class="day-head"><span class="day-number">04</span><div><span class="day-date">Viernes · llegada</span><h3>🏙️ Llegada a Tokio</h3></div></div><p class="day-lead">Primer día del viaje.</p></article>
+        <article class="day" id="dia5"><div class="day-head"><span class="day-number">05</span><div><span class="day-date">Sábado · este de Tokio</span><h3>🏮 Asakusa, Ueno y Akihabara</h3></div></div></article>
+        <article class="day" id="dia6"><div class="day-head"><span class="day-number">06</span><div><span class="day-date">Domingo · oeste de Tokio</span><h3>🌳 Harajuku, Meiji y Shibuya</h3></div></div></article>
+        <article class="day" id="dia7"><div class="day-head"><span class="day-number">07</span><div><span class="day-date">Lunes · mercado y bahía</span><h3>🐟 Tsukiji, Ginza y Tokio nocturno</h3></div></div></article>
     </section>
     <section id="kioto"><span class="section-kicker">8—12 diciembre</span><h2 class="section">⛩️ Kioto</h2>
-        <article class="day" id="dia8"><div class="day-head"><span class="day-number">08</span><div><span class="day-date">Martes · llegada</span><h3>🚄 Tokio a Kioto y primera vuelta por el ce[...]
-        <article class="day" id="dia9"><div class="day-head"><span class="day-number">09</span><div><span class="day-date">Miércoles · sur y este de Kioto</span><h3>⛩️ Fushimi Inari y templo[...]
-        <article class="day" id="dia10"><div class="day-head"><span class="day-number">10</span><div><span class="day-date">Miércoles · Kioto occidental</span><h3>🎋 Arashiyama, Kioto occidental y[...]
-        <article class="day" id="dia11"><div class="day-head"><span class="day-number">11</span><div><span class="day-date">Viernes · Kioto</span><h3>🏯 Arashiyama, Nanzen-ji y paseo</h3></div>[...]
-        <article class="day" id="dia12"><div class="day-head"><span class="day-number">12</span><div><span class="day-date">Sábado · traslado</span><h3>🚆 Kioto → Takayama</h3></div></div><[...]
+        <article class="day" id="dia8"><div class="day-head"><span class="day-number">08</span><div><span class="day-date">Martes · llegada</span><h3>🚄 Tokio a Kioto</h3></div></div></article>
+        <article class="day" id="dia9"><div class="day-head"><span class="day-number">09</span><div><span class="day-date">Miércoles · sur y este de Kioto</span><h3>⛩️ Fushimi Inari y Higashiyama</h3></div></div></article>
+        <article class="day" id="dia10"><div class="day-head"><span class="day-number">10</span><div><span class="day-date">Jueves · Kioto occidental</span><h3>🎋 Arashiyama</h3></div></div></article>
+        <article class="day" id="dia11"><div class="day-head"><span class="day-number">11</span><div><span class="day-date">Viernes · Kioto</span><h3>🏯 Nanzen-ji y paseo por Kioto</h3></div></div></article>
+        <article class="day" id="dia12"><div class="day-head"><span class="day-number">12</span><div><span class="day-date">Sábado · traslado</span><h3>🚆 Kioto → Takayama</h3></div></div></article>
     </section>
-    <section id="takayama"><span class="section-kicker">12—14 diciembre</span><h2 class="section">🏘️ Takayama</h2><article class="day" id="dia13"><div class="day-head"><span class="day-num[...]
-    <section id="kanazawa"><span class="section-kicker">14—15 diciembre</span><h2 class="section">🌿 Kanazawa</h2><article class="day" id="dia14"><div class="day-head"><span class="day-number[...]
-<section id="tokio-final"><span class="section-kicker">16 diciembre · vuelo a las 20:00</span><h2 class="section">🌿 Una última mañana en Tokio</h2><article class="day" id="dia16"><div class[...]
-<section id="restaurantes"><span class="section-kicker">Paradas para comer</span><h2 class="section">🍜 Ideas guardadas</h2><div class="idea-grid"><div class="idea"><h3>Tokio</h3><ul class="lis[...]
+    <section id="takayama"><span class="section-kicker">12—14 diciembre</span><h2 class="section">🏘️ Takayama</h2><article class="day" id="dia13"><div class="day-head"><span class="day-number">13</span><div><span class="day-date">Domingo · Takayama</span><h3>Casco histórico</h3></div></div></article></section>
+    <section id="kanazawa"><span class="section-kicker">14—15 diciembre</span><h2 class="section">🌿 Kanazawa</h2><article class="day" id="dia14"><div class="day-head"><span class="day-number">14</span><div><span class="day-date">Lunes · Kanazawa</span><h3>Jardines y barrios históricos</h3></div></div></article></section>
+    <section id="restaurantes"><span class="section-kicker">Paradas para comer</span><h2 class="section">🍜 Ideas guardadas</h2><div class="idea-grid"><div class="idea"><h3>Tokio</h3><p>Opciones locales cerca de la ruta.</p></div><div class="idea"><h3>Kioto</h3><p>Opciones locales cerca de la ruta.</p></div></div></section>
+</main>
 <footer><p>🇯🇵 Japón 2026 · Buen viaje</p><p>Guía flexible: los tiempos de paseo son aproximados y las reservas mandan.</p></footer>
 </body>
-<a href="rutas-google-maps">rutas-google-maps</a>
 </html>
